@@ -193,6 +193,24 @@
 				)
 			)
 			(pin passive line
+				(at 19.05 -15.24 180)
+				(length 2.54)
+				(name "PA7"
+					(effects
+						(font
+							(size 0.889 0.889)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
 				(at 19.05 -11.43 180)
 				(length 2.54)
 				(name "PA13-SWD"
@@ -239,24 +257,6 @@
 					)
 				)
 				(number "10"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 19.05 -15.24 180)
-				(length 2.54)
-				(name "7"
-					(effects
-						(font
-							(size 0.889 0.889)
-						)
-					)
-				)
-				(number "PA7"
 					(effects
 						(font
 							(size 1.27 1.27)
